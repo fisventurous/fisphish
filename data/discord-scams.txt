@@ -2446,6 +2446,7 @@ caax9990.com
 cacptcha.bot
 cacptha.bot
 caemux.com
+caezax.com
 caga-live.web.app
 caga-net.web.app
 caga-project.web.app
@@ -21938,6 +21939,7 @@ resolvedappissues.pages.dev
 resolver-desk.com
 resolverd.dev
 resolverpanel-3yi.pages.dev
+resource-dex.web.app
 resourcegatewayrpc.netlify.app
 resourcesdapp.help
 resourcesdapp.pages.dev
@@ -24802,6 +24804,7 @@ smeacommunity.com.au
 smitecommunity.org
 smmdiscord.com
 smowsgiving-newyear.com
+snap-pluss.com
 snaps-farcana.com
 snapshot-brevis.network
 snapshot-rhino.fi
