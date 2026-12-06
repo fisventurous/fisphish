@@ -467,6 +467,7 @@ roblox.pw
 roblox.qa
 roblox.re
 roblox.rw
+roblox.sa.com
 roblox.sbs
 roblox.sh
 roblox.sn
@@ -577,6 +578,7 @@ robloxr.com.pl
 robloxr.cv
 robloxr.de
 robloxr.gq
+robloxr.sa.com
 robloxr34.com
 robloxro.com
 robloxromania.com
@@ -632,6 +634,7 @@ robloxx.com.tr
 robloxx.de
 robloxx.org
 robloxx.ru
+robloxx.sa.com
 robloxxhacks.co
 robloxxx.com.tr
 robloxxxa.info

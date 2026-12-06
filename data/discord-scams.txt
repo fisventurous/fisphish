@@ -1891,6 +1891,7 @@ bloxlink.icu
 bloxlink.in
 bloxlink.lol
 bloxlink.ltd
+bloxlink.ly
 bloxlink.my
 bloxlink.name
 bloxlink.online
@@ -6220,6 +6221,7 @@ discord-gif.xyz
 discord-gifft.com
 discord-giffts.ru
 discord-giffts.xyz
+discord-gift-a7842gh11.netlify.app
 discord-gift-activate.cf
 discord-gift-activate.gq
 discord-gift-activate.ml
@@ -6753,6 +6755,7 @@ discord-offer.com
 discord-offers.com
 discord-official-hypesquad.com
 discord-official.crisp.help
+discord-officiel.github.io
 discord-og.com
 discord-ogifts.gq
 discord-one.ru
@@ -7561,6 +7564,7 @@ discordapp.pw
 discordapp.rest
 discordapp.rip
 discordapp.ro
+discordapp.sa.com
 discordapp.shop
 discordapp.site
 discordapp.social
@@ -7702,6 +7706,7 @@ discordcaptchaverify.xyz
 discordcb.pl
 discordcdn.co
 discordcdn.ml
+discordcdn.sa.com
 discordcdn.xyz
 discordcgift.cf
 discordch.com
@@ -22438,6 +22443,7 @@ robiox.one
 robiox.pk
 robiox.pl
 robiox.ru
+robiox.sa.com
 robiox.sbs
 robiox.serv00.net
 robiox.shop
@@ -22487,6 +22493,7 @@ robllox.fun
 robllox.my
 robllox.one
 robllox.one.styromex.de
+robllox.sa.com
 robllox.sbs
 robllox.shop
 robllox.top

@@ -608,6 +608,7 @@ dicsordsteam.com
 djscordsteam.com
 djscordsteam.complg.bet
 dliscordsteam.com
+dmarket-csgo.sa.com
 dota2-portalgaming.com
 dota2-portalgaming.pages.dev
 dota2-twitch.com
@@ -2941,6 +2942,7 @@ steamcommunity.pw
 steamcommunity.rest
 steamcommunity.ru
 steamcommunity.ru.net
+steamcommunity.sa.com
 steamcommunity.servehttp.com
 steamcommunity.shop
 steamcommunity.site
@@ -7120,6 +7122,7 @@ steampowered.jcharante.com
 steampowered.one
 steampowered.org
 steampowered.playtestrequests.com
+steampowered.sa.com
 steampowered.services
 steampowered.software
 steampowered.tw
