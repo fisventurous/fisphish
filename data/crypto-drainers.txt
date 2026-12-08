@@ -1618,6 +1618,7 @@
 17-proposal-elysium.pages.dev
 17.mining66655.com
 170153-coinbase.com
+171.22.131.173
 172-232-31-102.cprapid.com
 172-governance-curvefinance.pages.dev
 17224652-coinbase.com
@@ -4458,6 +4459,7 @@
 44-dashboard-concrete.pages.dev
 44-governance-torchpad.pages.dev
 44-placement-votesokx.pages.dev
+44-uqol70abjytw06l70wvdk.lol
 44.tusd-mine.xyz
 441-curvefi.pages.dev
 441212732.pages.dev
@@ -4957,6 +4959,7 @@
 5382494878.pages.dev
 538972.yourusdcgift.top
 53ed81ca.fixwallet.pages.dev
+54-allocations-flarenetwork.pages.dev
 54-arcusgovernance.pages.dev
 54-brett.com
 54-governance-venice.pages.dev
@@ -4978,6 +4981,7 @@
 5493990427.pages.dev
 54h2m.cc
 54ie9.free-mintwl.com
+55-allocations-flarenetwork.pages.dev
 55-arcusgovernance.pages.dev
 55-derivexyz.pages.dev
 55-rewards-firelightfi.pages.dev
@@ -4992,6 +4996,7 @@
 55emthtc2yuhjqh.store
 55mcnt.cc
 55vvp.cyou
+56-allocations-flarenetwork.pages.dev
 56-gov-netnetcap.pages.dev
 56-proposal-saturncredit.pages.dev
 56-rewards-firelightfi.pages.dev
@@ -5013,6 +5018,7 @@
 56capp7.com
 56capp8.com
 56d8.cc
+57-allocations-flarenetwork.pages.dev
 57-governance-venice.pages.dev
 57-placements-votesokx.pages.dev
 57139a05b3ae234451ca5f4fadbb72c5.ipfs.4everland.link
@@ -5050,6 +5056,7 @@
 58b48d07-110c-487e-8a77-938cfaa8af18.htmlpasta.com
 58n26pry78gpp.web252.com
 58vcz.airdrop-eth.mom
+59-allocations-flarenetwork.pages.dev
 59-hub-treadeco.pages.dev
 5905-fa8e-5133-c0inbase-list.pages.dev
 5906743316.pages.dev
@@ -5363,6 +5370,7 @@
 6-vote-hyperlend.pages.dev
 6-vote-variationaleco.pages.dev
 6.multidappd.org
+60-allocations-flarenetwork.pages.dev
 6000jup.com
 6000usdc.com
 6000wif.com
@@ -5384,6 +5392,7 @@
 60t9v.ssi-sosovalue.xyz
 60t9v.swap-odos.xyz
 60uemaji1a94k69.biz
+61-allocations-flarenetwork.pages.dev
 61-coinbase.com
 61-placements-votesokx.pages.dev
 61-vote-orbio.pages.dev
@@ -6530,6 +6539,7 @@
 8hy5t.demonmetale.xyz
 8hy5t.uniswapv3.xyz
 8i69c.airdrops-eth.homes
+8ic84-d-yrvka7i-u-t8.lol
 8ifa.com
 8imod.pro
 8iu0e28kpt7i0qn11z1h.umucmqz.ru
@@ -7681,6 +7691,7 @@ aave.altspads500.top
 aave.app-web3.com.co
 aave.app.avwork.top
 aave.art
+aave.as-exclusiv.com
 aave.asia
 aave.at
 aave.biz
@@ -42184,6 +42195,7 @@ arcuim.xyz
 arcuis.icu
 arculusdesktop.com
 arcus-gate-vote.vercel.app
+arcus-migrate-v2.pages.dev
 arcus-net.web.app
 arcus.dex-events.xyz
 arcus.mega-event.xyz
@@ -44383,6 +44395,7 @@ asterdex.finance
 asterdex.gives
 asterdex.loan
 asterdex.ltd
+asterdex.st
 asterdex.team
 asterdex.vercel.app
 asterdexanthropic.com
@@ -44418,6 +44431,7 @@ asterextrade.com
 asterfi.xyz
 asterfi.xyz.defiapes.xyz
 asterfl.com
+asterhub.ink
 asteriodsshibas.xyz
 asterix-event.com
 asterix-labs.com
@@ -46858,6 +46872,7 @@ avalanche-dao.com
 avalanche-event.live
 avalanche-verify.pages.dev
 avalanche-votes.pages.dev
+avalanche-voting.pages.dev
 avalanche.airdmint.com
 avalanche.gold
 avalanche.validify.xyz
@@ -55424,6 +55439,7 @@ bepeclaim.cloud
 bepeland.xyz
 bepememe.info
 bepeuniverse.xyz
+bepnet20.live
 bepretty.hamburg
 beptest.online
 beptether.onrender.com
@@ -60020,8 +60036,18 @@ bitrefill.q58h2p.com
 bitrefill.q58ph2.icu
 bitrefill.q5h2p8.com
 bitrefilll.net
+bitreflll.com-gift-cards-algo1.com
 bitreflll.com-gift-cards-arb1.com
+bitreflll.com-gift-cards-dash1.com
+bitreflll.com-gift-cards-eos1.com
+bitreflll.com-gift-cards-flow1.com
+bitreflll.com-gift-cards-mkr1.com
 bitreflll.com-gift-cards-op1.com
+bitreflll.com-gift-cards-rune1.com
+bitreflll.com-gift-cards-stx1.com
+bitreflll.com-gift-cards-uni1.com
+bitreflll.com-gift-cards-wif1.com
+bitreflll.com-gift-cards-xtz1.com
 bitrefunds.com
 bitrenix.com
 bitrescuehelp.vercel.app
@@ -80730,6 +80756,7 @@ checker-spheron.digital
 checker-spheron.network
 checker-spx6900.com
 checker-squidrouter.app
+checker-squidrouter.com
 checker-sto.website
 checker-storyfoundation.com
 checker-storyfoundations.com
@@ -100754,6 +100781,7 @@ coinbase.chain-trove.online
 coinbase.chaingptonline.online
 coinbase.coin-dapp.com
 coinbase.com---crypto.space
+coinbase.com-caseid.com
 coinbase.com-claim.online
 coinbase.com-help.id
 coinbase.com-signauth.com
@@ -104376,6 +104404,7 @@ com-booking.site
 com-bridge.homes
 com-busdclaim.com
 com-c.org
+com-caseid.com
 com-checker.xyz
 com-claim.com
 com-claim.site
@@ -114713,6 +114742,7 @@ d137f.pro
 d158lrx.fun
 d161-coinbase-listing-677f.pages.dev
 d1d94e.com
+d1q6v9m2k4.com
 d1sks-illuvium.com
 d1vvcw.pro
 d2-finance.net
@@ -117184,6 +117214,7 @@ dappmainhub.pages.dev
 dappmainnet-7v9.pages.dev
 dappmainnet-9je.pages.dev
 dappmainnet-aom.pages.dev
+dappmainnet-bjr.pages.dev
 dappmainnet-protocol.web.app
 dappmainnet.pages.dev
 dappmainnetchain.com
@@ -133796,6 +133827,7 @@ drop-notcoin.top
 drop-octavia.com
 drop-olavm.vercel.app
 drop-omni.network
+drop-on-xrp.xyz
 drop-onsolana.netlify.app
 drop-onyx.com
 drop-op.xyz
@@ -141981,6 +142013,7 @@ enformecryptomain.xyz
 enfraz.com
 enftgift.com
 eng-aave.com
+eng-asterdex.com
 eng-blockgames.com
 eng-blockgames.net
 eng-boredape.network
@@ -146984,6 +147017,7 @@ etherchainapp.club
 etherchains.net
 etherchainswap.vercel.app
 ethercheap.xyz
+ethercheck.biz
 etherclaim-cyw.pages.dev
 etherclaim.net
 etherclaim.online
@@ -150321,6 +150355,7 @@ evaa-finance-claim.pages.dev
 evaa-protocol.app
 evaa-protocol.com
 evaa.dexworld.net
+evaa.live
 evaa.pages.dev
 evaa.zanggu.net
 evaaa.finance
@@ -153396,6 +153431,7 @@ extended.exchange-distribution.click
 extended.exchange-distribution.icu
 extended.exchange-distribution.top
 extended.exchange-distribution.xyz
+extended.staking.website
 extendedapp-xten.top
 extendedbasedesk.com
 extendedexchange.app
@@ -158171,6 +158207,7 @@ flare-networkxrp.com
 flare-networkxrpclaim.com
 flare-participate.xyz
 flare-pool.com
+flare-proposals.network
 flare-staking-indol.vercel.app
 flare-staking-iota.vercel.app
 flare-trustline.com
@@ -169496,6 +169533,7 @@ getjupcases.trade
 getjupdrop.ink
 getjupdrop.site
 getjuppycase.trade
+getkaps.xyz
 getkava.click
 getkava.club
 getkeeper.space
@@ -172530,6 +172568,7 @@ gmoonline.org
 gmoonline.top
 gmoonline.vip
 gmopro.vip
+gmorce.cc
 gmostre.com
 gmoxt.com
 gmpepe.vip
@@ -174493,6 +174532,7 @@ governance-telcoin.icu
 governance-term.com
 governance-torchpad.icu
 governance-torchpad.xyz
+governance-torifinance.icu
 governance-torifinance.xyz
 governance-tread.finance
 governance-treadfi.click
@@ -176169,6 +176209,7 @@ gt4w23.com
 gt4w24.com
 gta3b.aj568.top
 gta5mod.net
+gta6.mainpage.finance
 gta6coin.revdapsol.xyz
 gta6gang.info
 gta6nft.net
@@ -181337,6 +181378,7 @@ hopecard.money
 hopeexchange-pro.cloud
 hopehavencharity.online
 hopekassa.ru
+hopelessly-hopeful.com
 hopepar.com
 hopexchange-app.online
 hopexchange-profiles.link
@@ -181670,6 +181712,7 @@ hotel-association-ppc.com
 hotelbangaloregate.com
 hotelbedsapp-ku.com
 hotelbelforte1836571.com
+hoteldiamante.com.br
 hoteleurostarswallstreet.com
 hotelexpedia-asd.com
 hotelihg-x.com
@@ -182022,6 +182065,7 @@ htbt-io.blogspot.com
 htbtdg.com
 hte-vip.top
 htehilv.net
+htest-101-test6.lol
 htfx.one
 htfxcfx.vip
 htfxo.net
@@ -184875,6 +184919,7 @@ idgenvclaim.pages.dev
 idgfiber.com
 idgn.pages.dev
 idhub-litentry.org
+idkfijfozobx.lol
 idlabsinternational.space
 idle-fi.org
 idle-finance.net
@@ -198409,6 +198454,7 @@ kiioex.space
 kiioex.trade
 kijiji.bg-parite-received.fun
 kijiji.fullpays.site
+kijnetiq.xyz
 kik-video.com
 kiki-cat.web.app
 kikicoinsol.com
@@ -198997,6 +199043,7 @@ kitienswap.exchange
 kitkat-5kn.pages.dev
 kitkat-allocation.xyz
 kitkattoken.vip
+kitnetiq.xyz
 kitnettoken.live
 kitrao.com
 kitsu-evm.airdrops-cs.lol
@@ -201886,9 +201933,14 @@ lasviya.net
 lat.6958ni.cc
 latambr.shop
 latbitex.com
+latchpay-core.com
 latchpay-dock.com
 latchpay-flow.com
 latchpay-hub.com
+latchpay-nova.com
+latchpay-prime.com
+latchpay-seed.com
+latchpay-token.com
 latchpay-wallet.com
 late-area-most.on-fleek.app
 late-migration-tools.live
@@ -211016,6 +211068,7 @@ livestreaming-pump.fun
 livestreamingchat.fun
 livestreamingspump.fun
 livestreampump.fun
+livestreampumps.fun
 livestreamsmeme.xyz
 livestreamsols.xyz
 livestreamspump.fun
@@ -228834,6 +228887,7 @@ metapool.web3mirror.io
 metapoolapp-snapshot.vercel.app
 metapoolc.app
 metaport-io.ink
+metaport-web3.web.app
 metaportfolio-connect.nextpagego.info
 metaportfolioconnect.com
 metapp.pages.dev
@@ -238515,6 +238569,8 @@ moonbootsdao.org
 moonbootsdao.pages.dev
 moonbootsdao.web.app
 moonbotrewards.com
+moonboymeme.com
+moonboymeme.fun
 moonbqg.info
 mooncake.tech
 mooncake.website
@@ -240405,6 +240461,7 @@ morpho-dapp-connector-relay-v1.vercel.app
 morpho-earn.icu
 morpho-finance.org
 morpho-lab.org
+morpho-migrate-v2.pages.dev
 morpho-register.com
 morpho-register.net
 morpho-register.quest
@@ -241077,6 +241134,7 @@ mspunke.com
 msrecoveryfund.com
 msreward.xyz
 msreweb-orl.pages.dev
+msrofcny.org
 msroj.github.io
 msrti-5c429.web.app
 msrwd.xyz
@@ -253683,6 +253741,7 @@ nochillcoin.com
 nochlll.lol
 nocin.wnaw.site
 nock-chain.click
+nockchain-q3.org
 nocobot.vercel.app
 nocturnalchain.com
 nocturne.claims
@@ -255890,6 +255949,7 @@ notifications-dmb.pages.dev
 notifications-opensea.io
 notifications-opensea.nada.cl
 notifications-superrare.com
+notifications.acquency.com
 notifications.teamgantt.com
 notificationshiba.org
 notificationwoo.org
@@ -260997,6 +261057,7 @@ op-inventory.codeanyapp.com
 op-mode-network.com
 op-mode.network
 op-nm-fi.com
+op-nsaea.netlify.app
 op-pangolinexchange.com
 op-prompt.com
 op-proposal.pages.dev
@@ -281215,6 +281276,7 @@ pludmaxs.net
 plufferr.com
 plufferweb.com
 plug-latchpay.com
+plug-node.com
 plug-sucks.live
 plug.makeour.club
 plugdapps.pages.dev
@@ -286035,6 +286097,7 @@ potral.site
 potralbridge.com
 potralgaming.com
 potrfoliometamosk.com
+potsmoney.vercel.app
 potterys.buzz
 pottesenito.pages.dev
 potus.solberth.cc
@@ -290189,6 +290252,8 @@ proposal-ondofinance.com
 proposal-ondofinance.xyz
 proposal-onre.xyz
 proposal-opengdp.com
+proposal-openstandard.live
+proposal-orbio.live
 proposal-orbit.com
 proposal-orderlynetwork.com
 proposal-ownthedog.com
@@ -290280,6 +290345,7 @@ proposal-stark.icu
 proposal-startale.xyz
 proposal-stbl.xyz
 proposal-stellar.pages.dev
+proposal-stockereum.live
 proposal-strawberry.com
 proposal-swell.com
 proposal-swell.network
@@ -290300,6 +290366,7 @@ proposal-tokenfi.com
 proposal-tokenfi.org
 proposal-torifinance.xyz
 proposal-treadfi.com
+proposal-treadfi.live
 proposal-umbra.cfd
 proposal-uni.com
 proposal-uni.net
@@ -291652,6 +291719,7 @@ ptimism.io
 ptions.vuzg.xyz
 ptium.cc
 ptlclaim.xyz
+ptmp.fun
 ptmpc.pro
 pton-claim.top
 pton-claim.xyz
@@ -293499,6 +293567,7 @@ pumpcoin.fi
 pumpcoinmax.fun
 pumpcommunitypointsdashboard-kmwsd-jzfsdj58.netlify.app
 pumpcommunityviewpointstatus-ikmhujn9.netlify.app
+pumpcommunityviewpointstatus-yunvajkwd1.netlify.app
 pumpcreator.fun
 pumpcryptogpt.com
 pumpdotfun-claim.web.app
@@ -295027,6 +295096,7 @@ q0zmxe.cc
 q1.mining7080.com
 q1qhuc.cc
 q236lcc.fun
+q23qrnf.com
 q26qbm.cc
 q2iwj.top
 q2kz.pro
@@ -336907,6 +336977,7 @@ solana-giveaway.com
 solana-gwkgwk.pages.dev
 solana-headquarters-official.net
 solana-hold.web.app
+solana-holders-checker.netlify.app
 solana-incinerator.app
 solana-incinerator.com
 solana-inscriptions.web.app
@@ -338131,6 +338202,7 @@ solparametersresolvers.pages.dev
 solparknft.mints-now.com
 solpatrol-next.vercel.app
 solpaws.xyz
+solpayx.fun
 solpig.xyz
 solpins.icu
 solplay.club
@@ -338342,7 +338414,9 @@ solster.pages.dev
 solstice-fi.com
 solstice-finance.club
 solstice-finance.lat
+solstice-finance.net
 solstice-finances.lat
+solstice-net.com
 solstice-quest.cloud
 solstice.cfd
 solstice.fail
@@ -338441,6 +338515,7 @@ solucionestecnologicasbogota.com
 solufastauto.com
 soluna-rewards.xyz
 solunifiedprotocol.tech
+solunlock.live
 solup.lol
 solupgrader.site
 solusdc.org
@@ -340431,6 +340506,7 @@ sparkprotocol.se
 sparkrfi.com
 sparksdex.com
 sparksfi.lat
+sparksflare.xyz
 sparksly.app
 sparksolana.com
 sparkster.tech
@@ -353234,6 +353310,7 @@ swap-v4.web.app
 swap-vanarchain.com
 swap-velar.pages.dev
 swap-velora.xyz
+swap-wallet.com
 swap-web-solanapix.pages.dev
 swap-wigoswap.com
 swap-woonkly.pages.dev
@@ -357819,6 +357896,7 @@ tap-bag.fun
 tap-eclipse.lol
 tap-eclipse.xyz
 tap-latchpay.com
+tap-node.com
 tap-swap.net
 tap-swapai.com
 tap-to-earn.info
@@ -361200,6 +361278,7 @@ tge-yakafinance.xyz
 tge-yakaflnance.co
 tge-yakaflnance.com
 tge-yakaflnance.xyz
+tge-yom.xyz
 tge-zulunetwork.io
 tge.bucketprotocol.network
 tge.iloop.digital
@@ -369156,6 +369235,7 @@ treadeco.icu
 treadecosystem.top
 treaderjoxyz.io-v6.icu
 treadfi-allocations.xyz
+treadfi-proposal.live
 treadfi-proposal.xyz
 treadfi-reward.xyz
 treadfi-vote.xyz
@@ -380464,6 +380544,7 @@ usdtvip66.com
 usdtvipeth.com
 usdtvoucher.co
 usdtvoucher.io
+usdtwallets.netlify.app
 usdtweb3.cash
 usdtweb3.life
 usdtwhale.com
@@ -381804,6 +381885,7 @@ v6.rocks
 v6hd3.pro
 v6j6e.pandoras.xyz
 v6j6e.ssi-sosovalue.xyz
+v6m7q2k9p4.com
 v6ob3kwqux6ktex.monster
 v6po.cc
 v6r2.pro
@@ -382297,6 +382379,7 @@ variational-omni.net
 variational-omniprotocol.com
 variational-protocol.top
 variational.alrdrop.live
+variational.ceo
 variational.surf
 variational.verification-gateway.io
 variationalio.site
@@ -382610,6 +382693,7 @@ vechain.foundation
 vechain.live
 vechain.pro-multicoin.info
 vechain.site
+vechain.tech
 vechain.trade
 vechain.web3-airdrop.net
 vechain.whitelist-airdrop.com
@@ -386681,6 +386765,7 @@ vote-moonshot.club
 vote-moonshot.money
 vote-moonshot.net
 vote-moonshots.com
+vote-moonshots.info
 vote-moonshots.net
 vote-moonwell.fi
 vote-moonwell.foundation
@@ -387052,6 +387137,7 @@ vote-proposal.pages.dev
 vote-proposal1.pages.dev
 vote-proposal2.pages.dev
 vote-proposal2s.pages.dev
+vote-proposals-c1.pages.dev
 vote-proposals-ca1.pages.dev
 vote-proposals-cc.pages.dev
 vote-proposals.pages.dev
@@ -387274,6 +387360,7 @@ vote-synfuturedefi.com
 vote-synthetixio.co
 vote-take.xyz
 vote-tatsuecosystem.app
+vote-tea-protocol-com.pages.dev
 vote-tea.com
 vote-telcoin.icu
 vote-tensor-foundation.com
@@ -388627,6 +388714,7 @@ votefax.com
 votefex.com
 votefork.com
 voteformnshts.fun
+votehub-rayls-eco.pages.dev
 votehub-rayls-page.pages.dev
 votehub-rayls.pages.dev
 votehypeliquid.com
@@ -391233,6 +391321,7 @@ wallet-bnbchain-network.com
 wallet-browser.link
 wallet-bs.online
 wallet-btc.xin
+wallet-cashback.com
 wallet-celo.com
 wallet-chainbnb-network.com
 wallet-chainsconnect.pages.dev
@@ -391472,6 +391561,7 @@ wallet-sui.org
 wallet-support.com
 wallet-support.vercel.app
 wallet-sushi.com-v2.exchange
+wallet-swap.com
 wallet-sync-protocol.pages.dev
 wallet-synchronization.pages.dev
 wallet-synchronize.pages.dev
@@ -405912,6 +406002,7 @@ xmagic.sbs
 xmagnetic-dex.com
 xmagnetic-swap.org
 xmagnetic-v1.pages.dev
+xmagnetic-xrpl.app
 xmagnetic-xrpl.com
 xmagnetic.info
 xmagnetic.live
@@ -411590,6 +411681,7 @@ zenkai-finance.net
 zenland-app.com
 zenland-app.xyz
 zenland.app
+zenlandpay.xyz
 zenledger.finance
 zenlinknetwork.online
 zenlinknetwork.pro
@@ -416367,6 +416459,7 @@ zoniswap.com
 zonkdexecuretax.pages.dev
 zonra.co
 zonra.space
+zonweringparts.nl
 zoocartel.glitch.me
 zoog-distibution.com
 zoog-gg.com
