@@ -1880,6 +1880,7 @@ bloxlink.bio
 bloxlink.bot
 bloxlink.cc
 bloxlink.co
+bloxlink.cv
 bloxlink.eu
 bloxlink.fun
 bloxlink.gr
@@ -11831,6 +11832,7 @@ flewxbit.com
 flexgo.top
 flipghost.shop
 flipghost.today
+flippyguard.com
 floidex.com
 florenceredirect.com
 flrboostconnect.top
@@ -22498,6 +22500,7 @@ robot-captcha.xyz
 robox.com.by
 robox.com.ge
 robqlox.com
+robredy.com
 robtlox.com
 robtox.com.cm
 robuux1.club
@@ -24690,6 +24693,7 @@ slotsstrike.com
 slotstates.com
 slotsx.cc
 slotted.online
+slotum.space
 slotzx.com
 slovoyage.com
 slowerwave.cyou

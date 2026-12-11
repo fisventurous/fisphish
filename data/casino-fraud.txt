@@ -2140,6 +2140,7 @@ mobile.forums.img.imap.secure.hedgies.win
 mobile.lyncdiscover.cpanel.app.analytics.winkdrop.net
 mobile.secure.mailout.mhcigarandwine.com
 mobile.staging.community.rpmo.analytics.winkdrop.net
+mobileslots.bet
 molewin.com
 monad.ambient.bet
 monkwin.com
