@@ -10253,6 +10253,7 @@ dorks.deno.dev
 doscord.com
 doscordapp.com
 dotvent.xyz
+doubeast.com
 double-openai.com
 doublespacex.com
 doubletesla.live
@@ -11839,6 +11840,7 @@ floidex.com
 florenceredirect.com
 flrboostconnect.top
 fluffsverse.net
+flurrypot.com
 flybox.my
 flyes-coin.com
 fmarket.bar
@@ -13970,6 +13972,7 @@ hshypesquadteam.gq
 hsmvem.com
 hsrvu.com
 htcoc.org
+htpps-robiox.com
 htps-www-robiox.com
 httpps-www-robiox.com
 https--robiox.com
@@ -31692,6 +31695,7 @@ wicks-bot.site
 wicksbot.site
 wicksbot.space
 wicksecure.site
+wicksportal.click
 wickstripe.shop
 wickverify.site
 wickverify.space
