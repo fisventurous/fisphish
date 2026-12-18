@@ -452615,7 +452615,6 @@ wormhole.farm
 wormhole.fitness
 wormhole.free-claiming.pro
 wormhole.free-claiming.site
-wormhole.ghost.io
 wormhole.gifts
 wormhole.global
 wormhole.guiva.top
