@@ -4908,6 +4908,7 @@ dexify.pro
 dexnodeblock.pages.dev
 dexrectification.live
 dexresolutionfix.pages.dev
+dexscreenerboost.xyz
 dezoxplay.com
 dfiscord.com
 dfscord-app.club
