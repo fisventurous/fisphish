@@ -1472,8 +1472,10 @@ bbcnews.crisp.help
 bbsyncs.pages.dev
 bbvalbon.click
 bby.rip
+bc-game.cool
 bc-game.space
 bc.vc
+bcgames.fun
 bcgaming.cfd
 be-104.xyz
 be-105.xyz
@@ -13540,6 +13542,7 @@ goldclon.cc
 goldencoin.cc
 goldencoins.cc
 goldenvault.net
+goldkings.net
 goldreels.us
 goldriserconnections.info
 goldtrader24.com
@@ -13774,6 +13777,7 @@ guxes.com
 gweim.lol
 gxcore.com
 gyazo.nl
+gymgave.com
 h-booster.com
 h-captcha.site
 h15t.cfd
@@ -30389,6 +30393,7 @@ utsavelectromech.net
 uvaezhylg.top
 uvo-channels.com
 uvo-world.com
+uzicas.com
 v-boost.info
 v-christmas.org
 v-collab-land-asset.com
