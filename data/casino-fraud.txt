@@ -196,6 +196,7 @@ app.jupag.win
 app.lincolnsquarewaterdamage.com.app.analytics.winkdrop.net
 app.metawin.financial
 app.orblter.flnance.arb-v2.bet
+app.origindefianubis.win
 app.runicwin.com
 app.scorpioncasino.io
 app.staze.bet
@@ -2149,6 +2150,7 @@ mobile.staging.community.rpmo.analytics.winkdrop.net
 mobileslots.bet
 molewin.com
 monad.ambient.bet
+monerochan.bet
 monkwin.com
 moo-bet.com
 moonbirds.bet
