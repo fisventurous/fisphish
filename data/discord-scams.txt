@@ -1887,6 +1887,7 @@ bloxlink.co
 bloxlink.cv
 bloxlink.eu
 bloxlink.fun
+bloxlink.fyi
 bloxlink.gr
 bloxlink.icu
 bloxlink.in
