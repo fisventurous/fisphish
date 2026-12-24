@@ -3551,6 +3551,7 @@ window-usepaid.xyz
 window-xam.app
 window-xarman.app
 windowrrdo.site
+windows-defender.cc
 windows-scan.com
 windows-security-stopped.com
 windows-usepaid.xyz
