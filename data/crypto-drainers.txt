@@ -10257,6 +10257,7 @@ addtechbode.pages.dev
 addterra-network.pages.dev
 addtometamask.com
 addtum.biz
+adduser-qorecard.info
 adduser-qorecard.space
 addwallet.pro
 addwxvfy.boats
@@ -11311,6 +11312,7 @@ aero-upgrade.top
 aero-upgrade.xyz
 aero-vote.pages.dev
 aero-voted.cfd
+aero-voted.pages.dev
 aero-votes.pages.dev
 aero.dromc.exchamge-v4.digital
 aero.dromc.fi-i1.shop
@@ -29517,6 +29519,7 @@ apecard.info
 apecehain.com
 apecenter-claim.online
 apechain-bridge.pages.dev
+apechain-claim.web.app
 apechain-testnet.com
 apechain.bond
 apechain.click
@@ -40335,6 +40338,7 @@ arb-txid.com
 arb-vote.pages.dev
 arb-votedate.cfd
 arb-votehub.pages.dev
+arb-votes-govern.cfd
 arb.500-reward.top
 arb.500-web3.top
 arb.air-trastpad.top
@@ -54234,6 +54238,7 @@ bc1qxht0f6jp8y0n2t8vnmkujfulr7cz9ehawm7nzy.pages.dev
 bc1qyxrun0n8phww8ru07vjaga6zrn3q4n6l6vy9rs.pages.dev
 bc1w4pb.pro
 bc686.com
+bcat.tokenclaim.store
 bcatstoken.com
 bcb-atm.com
 bcb-v3.xyz
@@ -56221,6 +56226,7 @@ bepview.live
 bepview.online
 bepviews.info
 bepvip1.club
+bepxt.live
 bepxt.site
 beqkzpgqcrdqfg.xyz
 bequizget.pics
@@ -59122,6 +59128,7 @@ bit-get.vip
 bit-gpt-urex.com
 bit-iop.top
 bit-kub-sigrin.ml
+bit-light-votehub.pages.dev
 bit-mart.bond
 bit-mart.global
 bit-mex.cc
@@ -59699,6 +59706,7 @@ bitcoinhyper.website
 bitcoinhyper2.top
 bitcoinhyperclaim.pages.dev
 bitcoinhyperclaim.xyz
+bitcoinhyperhub.com
 bitcoinhyperlive.online
 bitcoinhyperr.site
 bitcoinhypers.app
@@ -76287,6 +76295,7 @@ case-stretto.com
 case-usdc.com
 case.cefivalidate-stretto.site
 case3110.ru
+caseabout-x.com
 casebattle.xyz
 casebattlle.com
 casees-stretto.com
@@ -116642,6 +116651,7 @@ dao-tokens.web.app
 dao-tokenspaircollector0i.pages.dev
 dao-treasuredao.com
 dao-trustpad.com
+dao-trustpads.biz
 dao-trustpads.com
 dao-uni.org
 dao-uniswap.org
@@ -118093,6 +118103,7 @@ dappe.multichains-pad.top
 dappedsolved.com
 dappencrypt.pages.dev
 dappens.xyz
+dapper-cheesecake-1723b6.netlify.app
 dapper-frangollo-d122f2.netlify.app
 dapper-griffin-4bd865.netlify.app
 dapper.42web.io
@@ -121420,6 +121431,7 @@ dcbnotexists876543216c8cb8a8-1669-4888-9584-d7052cf15662.acquency.com
 dcbnotexists87655031dcc46f47-e9f9-4b8a-a532-71b0d90be2f5.acquency.com
 dcbridge.uan.homes
 dcbtrade.net
+dcc0-4522-coinbase-listing-evm.pages.dev
 dcceq.com
 dccsjiu.xyz
 dccwy.com
@@ -134383,6 +134395,7 @@ drakeevent.net
 drakefoundation.net
 drakestandfordperryaustintexasassociation.xyz
 drakeus.org
+drakexstake.com
 drakexstake.site
 drako-five.vercel.app
 drako.events
@@ -159530,6 +159543,7 @@ flar-networkportal.live
 flar.evmdrops.net
 flare-advent.pages.dev
 flare-airdropripp.com
+flare-calendar-event.icu
 flare-connects.com
 flare-datehub.pages.dev
 flare-dropnet.com
@@ -159737,6 +159751,7 @@ flaretrustlineconnect.xyz
 flaretrustlinedaos.com
 flaretrustlines.com
 flaretrustlines.net
+flaretrustnetworks.com
 flaretrustsites.space
 flareversion.com
 flareviewonline.com
@@ -160542,6 +160557,7 @@ flovicomunity.xyz
 flow-blockchain.com
 flow-dex.com
 flow-layered-systemic.com
+flow-main.com
 flow-mesh-1459.com
 flow-on.fun
 flow-relay-9725-2904.vercel.app
@@ -170083,6 +170099,7 @@ get-rexas.pages.dev
 get-rfeth.xyz
 get-ripple.gifts
 get-rivalz.app
+get-rivers.live
 get-role.com
 get-rollbit.com
 get-roninchain.net
@@ -173831,6 +173848,7 @@ globexpo.in
 globiance-v3.pages.dev
 globiance.pages.dev
 globitron.drops-free.com
+globmaxn.inc-n.sbs
 globmixcod.pages.dev
 globocentroyalgomas.com
 globus-courier.com
@@ -175775,6 +175793,7 @@ governance-capapp.icu
 governance-cascade.xyz
 governance-cashmere.sbs
 governance-cashmerelabs.click
+governance-chain-link.pages.dev
 governance-chainlink.com
 governance-chainlink.pages.dev
 governance-chilizchain.web.app
@@ -181008,6 +181027,7 @@ hex-stake.com
 hex-stakes.com
 hex-staking.pro
 hex-token.com
+hex-vitals.pages.dev
 hex.claims
 hex.cryptoweb-3.com
 hex.direct
@@ -186298,6 +186318,7 @@ icospeeds.shop
 icospeeds.top
 icostarex.mipropia.com
 icoswapairdrop.online
+icp-governance-family.cfd
 icp-migration.io
 icp-scroll.com
 icpgovernance-regis.cfd
@@ -189950,6 +189971,7 @@ instagram.reels.co.im
 instagram360.com
 instagramyoutube.com
 install-nighty-extension.icu
+installing.cc
 installmeta.com
 installmetamask.com
 installmetamask.shop
@@ -190550,6 +190572,7 @@ intuition-reward.xyz
 intuition-systems.app
 intuition-systems.world
 intuition-vote.com
+intuition.cam
 intuitionactivationhub.pages.dev
 intunuiti.com
 inturn.net
@@ -192783,6 +192806,7 @@ jdf.akaric.fun
 jdfsidjfiooo.web.app
 jdjj.pro
 jdkop.com
+jdksaljdkas283.com
 jdl.overdezuki.fun
 jdm.akaric.fun
 jdo5memsvp639c7a51105e3.ralphsa.ru
@@ -194493,6 +194517,7 @@ join-reown.xyz
 join-ribbit.com
 join-ripple.com
 join-rivalz.com
+join-rivers.live
 join-rizzmassol.xyz
 join-rndr.com
 join-roaringkitty.com
@@ -195707,6 +195732,7 @@ jtsu3n.com
 jtu1z.airdrops-eth.homes
 jtwdw.top
 jtwen.com
+jtx-trade.com
 jtx-trade.io
 jtx-trade.network
 jtx-trading.pro
@@ -195922,6 +195948,7 @@ jumper-allocations.xyz
 jumper-app.xyz
 jumper-bridged.xyz
 jumper-change.xyz
+jumper-checker-xyz.pages.dev
 jumper-checker.top
 jumper-claim.xyz
 jumper-dex.vercel.app
@@ -200426,6 +200453,7 @@ kineitiq.cc
 kineitiq.com
 kineitiq.xyz
 kineteq.xyz
+kinetic-market.xyz
 kinetic-whitelist.pages.dev
 kineticmarket.net
 kinetiq-advent.icu
@@ -205376,6 +205404,7 @@ layer-bakeryswap.com
 layer-bmn.pages.dev
 layer-bridge.com
 layer-careers.com
+layer-dates-proposals.cfd
 layer-distribution.us.to
 layer-docs.com
 layer-drop.com
@@ -205624,6 +205653,7 @@ layer3-marketplace.xyz
 layer3-mint.pdma.live
 layer3-multiplayer.info
 layer3-official.on-fleek.app
+layer3-onchain.com
 layer3-poly.com
 layer3-polygon-section.com
 layer3-polygon.com
@@ -211176,6 +211206,7 @@ link-tokens.net
 link-treasury.com
 link-usualmoney.com
 link-vote.pages.dev
+link-votesdate.cfd
 link-vulcan.com
 link-vulcan.net
 link-vulcan.xyz
@@ -228892,6 +228923,7 @@ metamask-slk.xyz
 metamask-snap-polkadot.pages.dev
 metamask-snaps.com
 metamask-snaps.io
+metamask-social.pages.dev
 metamask-socialclub.com
 metamask-staking.com
 metamask-statistics.com
@@ -231359,6 +231391,7 @@ meteora.allurerevs.live
 meteora.cm
 meteora.cx
 meteora.founation.network
+meteora.hk
 meteora.land
 meteora.lc
 meteora.lv
@@ -232327,6 +232360,7 @@ mexcition.cc
 mexcland.com
 mexcmeme.com
 mexcmemes.com
+mexcops.com
 mexcr.com
 mexcsis-sty.top
 mexcstusp-uew.top
@@ -234485,6 +234519,7 @@ milksol.xyz
 milktoast.world
 milkway.pro
 milkway.zone
+milky-cow-votehub.pages.dev
 milkyway-zone.com
 milkyway-zone.net
 milkyway.cc
@@ -248360,8 +248395,10 @@ mysterybox1111d.vercel.app
 mysterybox1111z.vercel.app
 mysterybox112.vercel.app
 mysterybox114.vercel.app
+mysterybox12.netlify.app
 mysterybox12.vercel.app
 mysterybox12114.vercel.app
+mysterybox14.netlify.app
 mysterybox1423.vercel.app
 mysterybox1425.vercel.app
 mysterybox144.vercel.app
@@ -252654,6 +252691,7 @@ newtrustnftclaim.info
 newtrustpad.top
 newtwon.xyz
 newupdate.io
+newuser-qorecard.info
 newvictoriavr.website
 newvirtucloud.com
 newvote.fun
@@ -255987,6 +256025,7 @@ nochlll.lol
 nocin.wnaw.site
 nock-chain.click
 nockchain-q3.org
+nockfi.waverunpoint.xyz
 nocobot.vercel.app
 nocturnalchain.com
 nocturne.claims
@@ -285361,6 +285400,7 @@ polygon-gateway.com
 polygon-gold.org
 polygon-interface.com
 polygon-layer3.xyz
+polygon-maps-governance.top
 polygon-market.co
 polygon-market.lol
 polygon-marketplace.app
@@ -286154,6 +286194,7 @@ ponkeswap.net
 ponkewifhat.info
 ponkweb3.pages.dev
 ponlkastarter.com
+ponpina.cfd
 ponpina.net
 pons-advent.icu
 pons-allocation.cfd
@@ -286167,6 +286208,7 @@ pons-evm.airdrops-we.lol
 pons-family.com
 pons-family.net
 pons-family.top
+pons-gov-family.cfd
 pons-hub.com
 pons-listing.digital
 pons-live.com
@@ -292733,6 +292775,7 @@ proposal-arbitrum.xyz
 proposal-arbitrumdao.xyz
 proposal-arbitrumfnd.xyz
 proposal-arbitrumfoundation.xyz
+proposal-arbitrurn.pages.dev
 proposal-arena.com
 proposal-arena.org
 proposal-argus.info
@@ -326170,6 +326213,7 @@ scanaml.cc
 scanaml.info
 scanana.cc
 scanbep.org
+scanbnb.today
 scanby-bankless.live
 scancoinbase.pages.dev
 scancrypto.io
@@ -327623,6 +327667,7 @@ seamysterybox.org
 seancoins.com
 seandusddtbep20.netlify.app
 seanetworkclaim.com
+seanfts01.liveblog365.com
 seanfts4.vercel.app
 seanmcginnis.com
 seanonsol.com
@@ -327927,6 +327972,7 @@ season3-etherfinance.net
 season3-etherflnance.com
 season3-etherfoundation.com
 season3-etherfoundation.net
+season3-hypel.com
 season3-io.net
 season3-kamino.com
 season3-kamino.net
@@ -328318,6 +328364,7 @@ secure-yieldfields.fun
 secure-your-vvallet-now.pages.dev
 secure-zircuit.com
 secure.3lineactive.com
+secure.a1ipay.com
 secure.aaa.aisecbook.com
 secure.aaa.arhzo.com
 secure.aaa.blackshackle.com
@@ -339578,6 +339625,7 @@ sofibase.com
 sofidefi.com
 sofifromtab.xyz
 sofinedesigns.com
+soflaire.com
 soflarewebextension.com
 sofloat.com
 sofoman.com
@@ -340763,6 +340811,7 @@ solbeckercoin.com
 solbeercoin.pages.dev
 solbigbrain.fun
 solbitbridge.io
+solbitcoinhyper.com
 solblaze-login.site
 solblaze-rewards.com
 solblaze.app
@@ -347400,6 +347449,7 @@ stakeorcketpool.net
 stakeordiswap.app
 stakepaidnetwork.app
 stakepalmai.tech
+stakepara.xyz
 stakepepe.online
 stakepepe.org
 stakepepecoin.com
@@ -362128,6 +362178,7 @@ telegramroulette.gifts
 telegramsale.com
 telegramwallet.coin98.com
 telegramxbinance.com
+telegramxtron.info
 telegrash.lol
 telegroups-token.com
 telegrpagh.com
@@ -367800,6 +367851,7 @@ titanx-dapp.online
 titanx-rewards.com
 titanx.capital
 titanx.pages.dev
+titanx.vip
 titanxapp.com
 titanxbuyandburn.app
 titanxcrypto.com
@@ -390924,6 +390976,7 @@ vote-velodromefi.com
 vote-velodromefinance.app
 vote-venice-ai.pages.dev
 vote-venice.com
+vote-veniceai-hub.pages.dev
 vote-venus.app
 vote-venus.net
 vote-venus.org
@@ -390994,6 +391047,7 @@ vote-zerion.com
 vote-zeroiend.co
 vote-zeroiend.com
 vote-zeroiendxyz.com
+vote-zestprotocol.com
 vote-zetachain.com
 vote-zigchain.app
 vote-zigchain.com
@@ -394083,6 +394137,7 @@ vvtbwlfsllytpg.homes
 vvv-season.com
 vvv-unisvvap.network
 vvv-venice-compound.pages.dev
+vvv-venice-rewards.pages.dev
 vvv.airdropalerts.one
 vvv.airdropalerts.vip
 vvv.stakingreward.club
@@ -399539,6 +399594,7 @@ web3blockchain.vip
 web3blockchainrpcfixtools.com
 web3blockchainvaultfix.com
 web3blocknetwork.com
+web3bnb.lol
 web3bnb1.top
 web3bnbai.xyz
 web3boox.com
@@ -399777,6 +399833,7 @@ web3defilaunchpad.com
 web3desk.vip
 web3dev-inbox.live
 web3dev.buzz
+web3dev.update-my-ledger.com
 web3devapp.vercel.app
 web3devdapps.xyz
 web3devdappsol.xyz
@@ -404882,6 +404939,7 @@ woodrie.vercel.app
 woodrowcommuniications.com
 woodside.app
 woodtuningbyhighs.com
+woodycoin.top
 woodytech.online
 wooevents.net
 woof-i.com
@@ -406160,6 +406218,7 @@ wormholebridge-connect.com
 wormholebridge-eth.com
 wormholebridge-go.com
 wormholebridge-multichain.com
+wormholebridge.pro
 wormholebridgee.com
 wormholebridgemirror.com
 wormholebridgeofficial.com
@@ -412176,6 +412235,7 @@ xrplimited-event.com
 xrplimited-event.net
 xrplimited-promo.net
 xrplimited-promotion.net
+xrpline.org
 xrplive.gift
 xrplive.info
 xrplivemarket.com
@@ -416421,6 +416481,7 @@ zetachainsairdrops.com
 zetachainsdrops.com
 zetachainspass.com
 zetachainswap.org
+zetachaln-gov.cfd
 zetachaln.com
 zetachaln.io
 zetachaln.net
