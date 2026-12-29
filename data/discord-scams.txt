@@ -31701,6 +31701,7 @@ wick-verifycation.ru
 wick.direct
 wickapp.fun
 wickauth.com
+wickauths.click
 wickbot-2mhj6trw9efq.vercel.app
 wickbot-6a2hjcxv3mn29.vercel.app
 wickbot-7kpqr9mnx2vl.vercel.app
