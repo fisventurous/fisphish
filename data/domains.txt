@@ -290322,6 +290322,7 @@ opensea-offer.giize.com
 opensea-offer.gleeze.com
 opensea-offer.info
 opensea-offer.io
+opensea-offer.kozow.com
 opensea-offer.misecure.com
 opensea-offer.ooguy.com
 opensea-offer.pigbeef.com.br
@@ -453155,6 +453156,7 @@ workshopcommunityrevote.com
 workshopcommunityrewards.com
 workshopcommunitys.com
 workshopcommunityselect.com
+workshopcommunitysharevotes.com
 workshopcommunitysign.com
 workshopcommunitysource.com
 workshopcommunityuservotes.com
